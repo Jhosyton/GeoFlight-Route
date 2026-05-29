@@ -1,0 +1,9 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=GeoFlight Route
+Exec=GeoFlight
+Icon=logo_geoflight
+Comment=Processamento de voo e geração de relatórios por FIP
+Categories=Utility;Science;Geography;
+Terminal=false

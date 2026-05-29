@@ -1,0 +1,20 @@
+GeoFlight Route - Linux
+
+Como executar:
+
+1. Abra o terminal na pasta do arquivo
+2. Execute:
+
+chmod +x GeoFlight_Route-x86_64.AppImage
+./GeoFlight_Route-x86_64.AppImage
+
+OU
+
+Clique com o botão direito no arquivo → Propriedades → Permitir execução
+
+Caso não abra:
+
+* Certifique-se de ter ambiente gráfico (KDE, GNOME, etc)
+* Instale xdg-utils:
+
+sudo apt install xdg-utils

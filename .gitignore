@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+build/
+dist/
+AppDir/
+squashfs-root/
+GeoFlight_build/
+
+*.AppImage
+linuxdeploy-x86_64.AppImage
+
+*.spec.bak
+.DS_Store
